@@ -1,0 +1,17 @@
+[project]
+name = "api-automation-testing"
+version = "0.1.0"
+description = "Portfolio demo: API automation with assertions, test data, and reporting"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "httpx>=0.27",
+  "pytest>=8.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest-html>=4.0", "ruff>=0.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
